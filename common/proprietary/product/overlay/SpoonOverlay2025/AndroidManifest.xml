@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" android:compileSdkVersion="37" android:compileSdkVersionCodename="17" package="com.android.systemui.overlay.spoonoverlay2025" platformBuildVersionCode="37" platformBuildVersionName="17">
+    <overlay android:isStatic="true" android:priority="1" android:targetPackage="android"/>
+    <overlay android:isStatic="true" android:priority="1" android:targetPackage="android"/>
+    <application android:extractNativeLibs="true" android:hasCode="false"/>
+</manifest>

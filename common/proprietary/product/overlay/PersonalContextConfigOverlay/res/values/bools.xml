@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <bool name="config_enablePersonalContextManagerService">true</bool>
+    <bool name="config_personalContextPerAppSettingDefault">true</bool>
+</resources>
