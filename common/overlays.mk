@@ -1,5 +1,4 @@
 PRODUCT_PACKAGES += \
-    PixelAccessibilityMenu \
     GoogleConfigOverlay \
     GoogleDeviceLockControllerOverlay \
     GoogleHealthConnectOverlay \
@@ -12,7 +11,6 @@ PRODUCT_PACKAGES += \
     PixelConfigOverlay2021 \
     PixelConfigOverlayCommon \
     PixelSettingsProvider \
-    SpoonOverlay2025 \
     SystemUIGXOverlay \
     PixelSystemUIGoogle \
     VerifierResOverlay \
