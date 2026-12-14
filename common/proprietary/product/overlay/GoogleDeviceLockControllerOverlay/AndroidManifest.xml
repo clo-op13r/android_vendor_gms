@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" android:compileSdkVersion="37" android:compileSdkVersionCodename="17" package="com.google.android.overlay.devicelockcontroller" platformBuildVersionCode="37" platformBuildVersionName="17">
+    <application android:extractNativeLibs="true" android:hasCode="false"/>
+    <overlay android:isStatic="true" android:priority="0" android:targetName="DeviceLockResources" android:targetPackage="com.google.android.devicelockcontroller"/>
+</manifest>

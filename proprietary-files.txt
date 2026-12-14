@@ -1,0 +1,281 @@
+# All unpinned blobs below are extracted from grizzly-cp4a.261205.008.b2
+
+# Accessibility Menu
+
+# AI Core
+
+# AmbientStreaming
+
+# AndroidAuto
+product/priv-app/AndroidAutoStubPrebuilt/AndroidAutoStubPrebuilt.apk;PRESIGNED
+
+# Audio
+product/media/audio/alarms/A_real_hoot.ogg
+product/media/audio/alarms/Bright_morning.ogg
+product/media/audio/alarms/Cuckoo_clock.ogg
+product/media/audio/alarms/Early_twilight.ogg
+product/media/audio/alarms/Fresh_morning.ogg
+product/media/audio/alarms/Fresh_start.ogg
+product/media/audio/alarms/Full_of_wonder.ogg
+product/media/audio/alarms/Gentle_breeze.ogg
+product/media/audio/alarms/Icicles.ogg
+product/media/audio/alarms/Jump_start.ogg
+product/media/audio/alarms/Loose_change.ogg
+product/media/audio/alarms/Rolling_fog.ogg
+product/media/audio/alarms/Spokes.ogg
+product/media/audio/alarms/Sunshower.ogg
+product/media/audio/notifications/Beginning.ogg
+product/media/audio/notifications/Coconuts.ogg
+product/media/audio/notifications/Duet.ogg
+product/media/audio/notifications/End_note.ogg
+product/media/audio/notifications/Eureka.ogg
+product/media/audio/notifications/Gentle_gong.ogg
+product/media/audio/notifications/Kernel.ogg
+product/media/audio/notifications/Mallet.ogg
+product/media/audio/notifications/Orders_up.ogg
+product/media/audio/notifications/Ping.ogg
+product/media/audio/notifications/Pipes.ogg
+product/media/audio/notifications/Popcorn.ogg
+product/media/audio/notifications/Shopkeeper.ogg
+product/media/audio/notifications/Sticks_and_stones.ogg
+product/media/audio/notifications/Tuneup.ogg
+product/media/audio/notifications/Tweeter.ogg
+product/media/audio/notifications/Twinkle.ogg
+product/media/audio/ringtones/Copycat.ogg
+product/media/audio/ringtones/Crackle.ogg
+product/media/audio/ringtones/Flutterby.ogg
+product/media/audio/ringtones/Hotline.ogg
+product/media/audio/ringtones/Leaps_and_bounds.ogg
+product/media/audio/ringtones/Lollipop.ogg
+product/media/audio/ringtones/Lost_and_found.ogg
+product/media/audio/ringtones/Mash_up.ogg
+product/media/audio/ringtones/Monkey_around.ogg
+product/media/audio/ringtones/Schools_out.ogg
+product/media/audio/ringtones/The_big_adventure.ogg
+product/media/audio/ringtones/The_next_adventure.ogg
+product/media/audio/ringtones/Your_new_adventure.ogg
+product/media/audio/ringtones/Zen_too.ogg
+product/media/audio/ui/ChargingStarted.ogg
+product/media/audio/ui/Dock.ogg
+product/media/audio/ui/Effect_Tick.ogg
+product/media/audio/ui/InCallNotification.ogg
+product/media/audio/ui/KeypressDelete.ogg
+product/media/audio/ui/KeypressReturn.ogg
+product/media/audio/ui/KeypressSpacebar.ogg
+product/media/audio/ui/KeypressStandard.ogg
+product/media/audio/ui/Lock.ogg
+product/media/audio/ui/LowBattery.ogg
+product/media/audio/ui/NFCFailure.ogg
+product/media/audio/ui/NFCInitiated.ogg
+product/media/audio/ui/NFCSuccess.ogg
+product/media/audio/ui/NFCTransferComplete.ogg
+product/media/audio/ui/NFCTransferInitiated.ogg
+product/media/audio/ui/Undock.ogg
+product/media/audio/ui/Unlock.ogg
+product/media/audio/ui/VideoRecord.ogg
+product/media/audio/ui/VideoStop.ogg
+product/media/audio/ui/WirelessChargingStarted.ogg
+product/media/audio/ui/audio_end.ogg
+product/media/audio/ui/audio_initiate.ogg
+product/media/audio/ui/camera_click.ogg
+product/media/audio/ui/camera_focus.ogg
+product/media/audio/ui/reverse_charging_end.ogg
+product/media/audio/ui/reverse_charging_start.ogg
+
+# Browser
+product/app/Chrome-Stub/Chrome-Stub.apk;OVERRIDES=webview,Browser2,Jelly;PRESIGNED
+product/app/Chrome/Chrome.apk.gz
+product/app/TrichromeLibrary-Stub/TrichromeLibrary-Stub.apk;PRESIGNED
+product/app/TrichromeLibrary/TrichromeLibrary.apk.gz
+product/app/WebViewGoogle-Stub/WebViewGoogle-Stub.apk;OVERRIDES=webview;PRESIGNED
+product/app/WebViewGoogle/WebViewGoogle.apk.gz
+
+# Calculator
+product/app/CalculatorGooglePrebuilt_85011599/CalculatorGooglePrebuilt_85011599.apk;OVERRIDES=ExactCalculator;PRESIGNED
+
+# Calendar
+product/app/CalendarGooglePrebuilt/CalendarGooglePrebuilt.apk;OVERRIDES=Calendar2,Calendar,Etar;PRESIGNED
+
+# Clock
+product/priv-app/PrebuiltDeskClockGoogle_76112331/PrebuiltDeskClockGoogle_76112331.apk;OVERRIDES=DeskClock;PRESIGNED
+
+# Creative Assistant
+
+# Device Connectivity Service
+
+# Device Personalization Services
+
+# Files
+product/priv-app/FilesPrebuilt/FilesPrebuilt.apk;PRESIGNED
+system/priv-app/DocumentsUIGoogle/DocumentsUIGoogle.apk;OVERRIDES=DocumentsUI;PRESIGNED
+system_ext/priv-app/StorageManagerGoogle/StorageManagerGoogle.apk;OVERRIDES=StorageManager;PRESIGNED
+
+# Flipendo
+
+# Gemini
+
+# Google search
+
+# Gmail
+
+# Google Play
+# Pinned: since CP2A the dump only ships GMS Core inside product/apex/com.google.android.gmssystem.prodvic.apex,
+# so this was unpacked from that APEX payload (priv-app/PrebuiltGmsCoreVic@CP2A.260805.005) and is kept as a flat
+# priv-app. Its privapp allowlist and install-in-user-type config are already covered by
+# privapp-permissions-google-p.xml and preinstalled-packages-product-pixel-2017-and-newer.xml.
+product/priv-app/PrebuiltGmsCoreVic/PrebuiltGmsCoreVic.apk;PRESIGNED|22b45b098db7920e9c2a17c0a75ee0bfa17ea6f0
+product/priv-app/ConfigUpdater/ConfigUpdater.apk;PRESIGNED
+product/priv-app/Phonesky/Phonesky.apk;OVERRIDES=messaging;PRESIGNED
+product/priv-app/PrebuiltGmsCore/app_chimera/m/PrebuiltGmsCoreVic_AdsDynamite/PrebuiltGmsCoreVic_AdsDynamite.apk;PRESIGNED
+product/priv-app/PrebuiltGmsCore/app_chimera/m/PrebuiltGmsCoreVic_CronetDynamite/PrebuiltGmsCoreVic_CronetDynamite.apk;PRESIGNED
+product/priv-app/PrebuiltGmsCore/app_chimera/m/PrebuiltGmsCoreVic_DynamiteLoader/PrebuiltGmsCoreVic_DynamiteLoader.apk;PRESIGNED
+product/priv-app/PrebuiltGmsCore/app_chimera/m/PrebuiltGmsCoreVic_DynamiteModulesA/PrebuiltGmsCoreVic_DynamiteModulesA.apk;PRESIGNED
+product/priv-app/PrebuiltGmsCore/app_chimera/m/PrebuiltGmsCoreVic_DynamiteModulesC/PrebuiltGmsCoreVic_DynamiteModulesC.apk;PRESIGNED
+product/priv-app/PrebuiltGmsCore/app_chimera/m/PrebuiltGmsCoreVic_GoogleCertificates/PrebuiltGmsCoreVic_GoogleCertificates.apk;PRESIGNED
+product/priv-app/PrebuiltGmsCore/app_chimera/m/PrebuiltGmsCoreVic_MapsDynamite/PrebuiltGmsCoreVic_MapsDynamite.apk;PRESIGNED
+product/priv-app/PrebuiltGmsCore/app_chimera/m/PrebuiltGmsCoreVic_MeasurementDynamite/PrebuiltGmsCoreVic_MeasurementDynamite.apk;PRESIGNED
+product/priv-app/PrebuiltGmsCore/m/independent/AndroidPlatformServices/AndroidPlatformServices.apk;PRESIGNED
+product/priv-app/PrebuiltGmsCore/m/optional/MlkitBarcodeUIPrebuilt.apk;PRESIGNED
+product/priv-app/PrebuiltGmsCore/m/optional/TfliteDynamitePrebuilt.apk;PRESIGNED
+product/priv-app/PrebuiltGmsCore/m/optional/VisionBarcodePrebuilt.apk;PRESIGNED
+system/app/GoogleExtShared/GoogleExtShared.apk;OVERRIDES=ExtShared;PRESIGNED
+system_ext/priv-app/GoogleServicesFramework/GoogleServicesFramework.apk;PRESIGNED
+
+# Intelligence
+
+# Keyboard
+product/app/LatinIMEGooglePrebuilt/LatinIMEGooglePrebuilt.apk;OVERRIDES=LatinIME;PRESIGNED
+product/usr/share/ime/google/d3_lms/ko_2018030706.zip
+product/usr/share/ime/google/d3_lms/mozc.data
+product/usr/share/ime/google/d3_lms/zh_CN_2018030706.zip
+
+# Location
+
+# ModuleMetadataGoogle
+product/app/ModuleMetadataGoogle/ModuleMetadataGoogle.apk;OVERRIDES=ModuleMetadata;PRESIGNED
+
+# Offline VoiceRecognition Models
+
+# Overlays
+product/overlay/AccessibilityMenu__grizzly__auto_generated_rro_product.apk:product/overlay/PixelAccessibilityMenu.apk;EXTRACT_ONLY
+product/overlay/GoogleConfigOverlay.apk;EXTRACT_ONLY
+product/overlay/GoogleDeviceLockControllerOverlay.apk;EXTRACT_ONLY
+product/overlay/GoogleHealthConnectOverlay.apk;EXTRACT_ONLY
+product/overlay/GoogleWebViewOverlay.apk;EXTRACT_ONLY
+product/overlay/ManagedProvisioningPixelOverlay.apk;EXTRACT_ONLY
+product/overlay/PixelConfigOverlay2018.apk;EXTRACT_ONLY
+product/overlay/PixelConfigOverlay2019.apk;EXTRACT_ONLY
+product/overlay/PixelConfigOverlay2019Midyear.apk;EXTRACT_ONLY
+product/overlay/PixelConfigOverlay2021.apk;EXTRACT_ONLY
+product/overlay/PixelConfigOverlayCommon.apk;EXTRACT_ONLY
+product/overlay/SettingsProvider__grizzly__auto_generated_rro_product.apk:product/overlay/PixelSettingsProvider.apk;EXTRACT_ONLY
+product/overlay/SystemUIGXOverlay.apk;EXTRACT_ONLY
+product/overlay/SystemUIGoogle__grizzly__auto_generated_rro_product.apk:product/overlay/PixelSystemUIGoogle.apk;EXTRACT_ONLY
+
+# NgaResources
+product/etc/sysconfig/nga.xml
+
+# PackageInstaller
+
+# Permissions
+product/etc/default-permissions/default-permissions.xml
+product/etc/permissions/com.google.android.dialer.support.xml
+product/etc/permissions/privapp-permissions-google-p.xml
+product/etc/permissions/split-permissions-google.xml
+system/etc/permissions/privapp-permissions-google.xml
+system_ext/etc/permissions/privapp-permissions-google-se.xml
+
+# Phone
+product/app/GoogleContacts/GoogleContacts.apk;OVERRIDES=Contacts,Contacts2;PRESIGNED
+product/framework/com.google.android.dialer.support.jar
+product/priv-app/PrebuiltBugle/PrebuiltBugle.apk;PRESIGNED
+
+# Photo
+product/app/Photos/Photos.apk;OVERRIDES=Gallery2;PRESIGNED
+
+# Pixel Core Services
+
+# Pixel Screenshots
+
+# Pixel Sense (Device Intelligence)
+
+# Pixel VIPs
+
+# Print
+system/app/GooglePrintRecommendationService/GooglePrintRecommendationService.apk;OVERRIDES=PrintRecommendationService;PRESIGNED
+
+# Quick Share extension
+
+# SafetyHub
+system_ext/app/EmergencyInfoGoogleNoUi/EmergencyInfoGoogleNoUi.apk
+
+# Search Selector
+
+# Security
+product/etc/security/fsverity/gms_fsverity_cert.der
+product/etc/security/fsverity/play_store_fsi_cert.der
+
+# SettingsIntelligence
+
+# Setup
+product/priv-app/GoogleRestorePrebuilt-v1111728/GoogleRestorePrebuilt-v1111728.apk;PRESIGNED
+product/priv-app/PartnerSetupPrebuilt/PartnerSetupPrebuilt.apk;PRESIGNED
+
+# Sound
+
+# Switch Access
+
+# Sysconfig
+product/etc/preferred-apps/google.xml
+product/etc/sysconfig/allowed_apex_com.google.android.gmssystem.xml
+product/etc/sysconfig/allowlist_com.android.omadm.service.xml
+product/etc/sysconfig/ambient_data.xml
+product/etc/sysconfig/app-lock-exempt-pixel.xml
+product/etc/sysconfig/contextual_search.xml
+product/etc/sysconfig/dreamliner.xml
+product/etc/sysconfig/game_service.xml
+product/etc/sysconfig/gemini_experience.xml
+product/etc/sysconfig/google-hiddenapi-package-whitelist.xml
+product/etc/sysconfig/google-initial-package-stopped-states.xml
+product/etc/sysconfig/google-install-constraints-package-allowlist.xml
+product/etc/sysconfig/google-staged-installer-whitelist.xml
+product/etc/sysconfig/google.xml
+product/etc/sysconfig/google_build.xml
+product/etc/sysconfig/google_xr_projected.xml
+product/etc/sysconfig/nexus.xml
+product/etc/sysconfig/pixel_experience_2017.xml
+product/etc/sysconfig/pixel_experience_2018.xml
+product/etc/sysconfig/pixel_experience_2019.xml
+product/etc/sysconfig/pixel_experience_2019_midyear.xml
+product/etc/sysconfig/pixel_experience_2020.xml
+product/etc/sysconfig/pixel_experience_2020_midyear.xml
+product/etc/sysconfig/pixel_experience_2021.xml
+product/etc/sysconfig/pixel_experience_2021_midyear.xml
+product/etc/sysconfig/pixel_experience_2022.xml
+product/etc/sysconfig/pixel_experience_2022_midyear.xml
+product/etc/sysconfig/pixel_experience_2023.xml
+product/etc/sysconfig/pixel_experience_2023_midyear.xml
+product/etc/sysconfig/pixel_experience_2024.xml
+product/etc/sysconfig/pixel_experience_2024_midyear.xml
+product/etc/sysconfig/pixel_experience_2025.xml
+product/etc/sysconfig/pixel_experience_2025_midyear.xml
+product/etc/sysconfig/spoon.xml
+
+# System UI Clocks
+# These are System UI plugins, which must match System UI's certificate.
+# Therefore, DO NOT mark these as PRESIGNED.
+
+# Tags
+system/priv-app/TagGoogle/TagGoogle.apk;OVERRIDES=Tag;PRESIGNED
+
+# Tethering Entitlement
+product/priv-app/TetheringEntitlement/TetheringEntitlement.apk;PRESIGNED
+
+# Turbo
+#system_ext/priv-app/TurboAdapter/TurboAdapter.apk
+
+# VPN by Google
+
+# Voice
+
+# Wellbeing
