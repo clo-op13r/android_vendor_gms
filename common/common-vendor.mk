@@ -129,9 +129,7 @@ PRODUCT_COPY_FILES += \
 
 PRODUCT_PACKAGES += \
     GoogleExtShared \
-    GooglePrintRecommendationService \
     DocumentsUIGoogle \
-    TagGoogle \
     CalculatorGooglePrebuilt_85011599 \
     CalendarGooglePrebuilt \
     Chrome-Stub \
@@ -145,7 +143,6 @@ PRODUCT_PACKAGES += \
     ConfigUpdater \
     FilesPrebuilt \
     GoogleRestorePrebuilt-v1111728 \
-    PartnerSetupPrebuilt \
     Phonesky \
     PrebuiltBugle \
     PrebuiltDeskClockGoogle_76112331 \
@@ -162,10 +159,7 @@ PRODUCT_PACKAGES += \
     TfliteDynamitePrebuilt \
     VisionBarcodePrebuilt \
     PrebuiltGmsCoreVic \
-    TetheringEntitlement \
-    EmergencyInfoGoogleNoUi \
     GoogleServicesFramework \
-    StorageManagerGoogle \
     com.google.android.dialer.support
 
 include vendor/gms/common/overlays.mk
